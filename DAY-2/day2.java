@@ -16,7 +16,7 @@ int i = 1000;
 long l = 13_45_98_44L;
 // long l = 13459844 we can write it like this too
 
-flot f = 11.44f;
+float f = 11.44f;
 // float stores the decimal , f is variable name ,
 // 11.44"f" this f tells java to treat the val. as flost
 
