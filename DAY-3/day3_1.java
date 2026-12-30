@@ -11,3 +11,5 @@
 }
 
 //in this we will do type casting 
+// conversion is automatic conversion
+// and casting is explicite conversion
