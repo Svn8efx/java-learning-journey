@@ -3,7 +3,7 @@ public class day3_3 {
     public static void main(String[] args) {
         
         int num1 = 7;
-        num1 += 2; // or we can do (num++;) / (++num;)
+        num1 += 2; // or we can do (num++;) / (++num;) (but it will add ony 1, they are similr but not same)
 
         // this will add 2 on assigned num1 
 

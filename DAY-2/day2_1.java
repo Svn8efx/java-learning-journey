@@ -20,7 +20,7 @@ class day2_1 {
 
 // int - 4byte - 
 // use long for more storage 8byte
-// use short for short nums. will only 1 byte
+// use short for short nums. will only 2 byte
 // byte - 1 -> -2^7 to 2^7-1 
 // boolean -> true or flase (not 0 & 1) 
 // boolean b = true or flase 
